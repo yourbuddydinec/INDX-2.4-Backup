@@ -87,13 +87,20 @@
         "timestamp": 1795629405,
         "total": 27,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796158148,
+        "total": 34,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"flexi-rex-improved-v3-prusai3mk3_TPU_1h45m.gcode\",\"job_id\":\"000085\",\"object_height\":13.0,\"start_time\":1795629377.473537}",
+        "last_occupied": "{\"filename\":\"flexi-rex-improved-v3-prusai3mk3_TPU_1h45m.gcode\",\"job_id\":\"000086\",\"object_height\":13.0,\"start_time\":1796158114.0875447}",
         "outlines": "{\"filename\":\"flexi-rex-improved-v3-prusai3mk3_TPU_1h45m.gcode\",\"objects\":[[[117.9,132.8],[118.1,132.3],[132.7,131.9],[181.6,132.1],[234.1,184.4],[218.2,194.8],[194.6,199.6],[165.9,191.4],[118.5,134.4],[117.9,132.8]]]}"
       },
       "default_macros": {
@@ -226,20 +233,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 2.370555555555832
+            "used_h": 2.428333333333619
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 2.370555555555832
+            "used_h": 2.428333333333619
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 2.370555555555832
+            "used_h": 2.428333333333619
           }
         },
-        "total_h": 2.370555555555832
+        "total_h": 2.428333333333619
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -353,7 +360,7 @@
         "heat_rate": 0.07084985077381134
       },
       "heater_bed": {
-        "heat_rate": 2.986119508743286
+        "heat_rate": 2.8402810096740723
       }
     }
   },

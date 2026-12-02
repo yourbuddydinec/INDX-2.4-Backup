@@ -129,14 +129,21 @@
         "timestamp": 1796192311,
         "total": 29,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796246569,
+        "total": 33,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"benchy_4t_TPU_2h49m.gcode\",\"job_id\":\"00008C\",\"object_height\":48.0,\"start_time\":1796192281.7079933}",
-        "outlines": "{\"filename\":\"benchy_4t_TPU_2h49m.gcode\",\"objects\":[[[98.1,108.7],[158.1,108.7],[158.1,139.7],[98.1,139.7]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"job_id\":\"00008D\",\"object_height\":1.8,\"start_time\":1796246536.9369354}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"objects\":[[[43.0,100.0],[81.3,100.0],[81.3,122.1],[43.0,122.1],[43.0,100.0]],[[256.3,106.8],[294.6,106.8],[294.6,128.9],[256.3,128.9],[256.3,106.8]],[[151.1,108.0],[189.4,108.0],[189.4,130.1],[151.1,130.1],[151.1,108.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -268,20 +275,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 10.977777777769878
+            "used_h": 11.045833333325227
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 10.977777777769878
+            "used_h": 11.045833333325227
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 10.977777777769878
+            "used_h": 11.045833333325227
           }
         },
-        "total_h": 10.977777777769878
+        "total_h": 11.045833333325227
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -395,7 +402,7 @@
         "heat_rate": 0.07084985077381134
       },
       "heater_bed": {
-        "heat_rate": 2.738677501678467
+        "heat_rate": 2.7717509269714355
       }
     }
   },

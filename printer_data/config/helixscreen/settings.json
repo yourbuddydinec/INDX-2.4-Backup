@@ -73,15 +73,6 @@
         "window": 1
       },
       {
-        "phases": {
-          "HOMING": 8
-        },
-        "temp_bucket": 1,
-        "timestamp": 1794813886,
-        "total": 382,
-        "window": 1
-      },
-      {
         "phases": {},
         "temp_bucket": 1,
         "timestamp": 1795629405,
@@ -143,13 +134,20 @@
         "timestamp": 1796247025,
         "total": 12,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796248364,
+        "total": 21,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"job_id\":\"00008E\",\"object_height\":1.8,\"start_time\":1796247012.2295618}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"job_id\":\"00008F\",\"object_height\":1.8,\"start_time\":1796248343.3431704}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"objects\":[[[43.0,100.0],[81.3,100.0],[81.3,122.1],[43.0,122.1],[43.0,100.0]],[[256.3,106.8],[294.6,106.8],[294.6,128.9],[256.3,128.9],[256.3,106.8]],[[151.1,108.0],[189.4,108.0],[189.4,130.1],[151.1,130.1],[151.1,108.0]]]}"
       },
       "default_macros": {

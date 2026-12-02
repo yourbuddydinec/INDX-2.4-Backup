@@ -128,7 +128,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"benchy_4t_TPU_2h27m.gcode\",\"job_id\":\"00008A\",\"object_height\":48.0,\"start_time\":1796186096.5457022}",
+        "last_occupied": "{\"filename\":\"benchy_4t_TPU_2h27m.gcode\",\"job_id\":\"00008B\",\"object_height\":48.0,\"start_time\":1796186149.9752944}",
         "outlines": "{\"filename\":\"benchy_4t_TPU_2h27m.gcode\",\"objects\":[[[146.0,150.3],[206.0,150.3],[206.0,181.3],[146.0,181.3]]]}"
       },
       "default_macros": {
@@ -261,20 +261,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 4.746111111111759
+            "used_h": 5.59000000000078
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 4.746111111111759
+            "used_h": 5.59000000000078
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 4.746111111111759
+            "used_h": 5.59000000000078
           }
         },
-        "total_h": 4.746111111111759
+        "total_h": 5.59000000000078
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

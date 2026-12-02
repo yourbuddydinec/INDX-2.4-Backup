@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1796158674,
-        "total": 11,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1796158829,
         "total": 10,
         "window": 1
@@ -140,6 +133,16 @@
         "temp_bucket": 1,
         "timestamp": 1796249330,
         "total": 12,
+        "window": 1
+      },
+      {
+        "phases": {
+          "HOMING": 22,
+          "QGL": 230
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796249738,
+        "total": 311,
         "window": 1
       }
     ]

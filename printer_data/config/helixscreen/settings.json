@@ -135,8 +135,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"benchy_4t_TPU_2h27m.gcode\",\"job_id\":\"00008B\",\"object_height\":48.0,\"start_time\":1796186149.9752944}",
-        "outlines": "{\"filename\":\"benchy_4t_TPU_2h27m.gcode\",\"objects\":[[[146.0,150.3],[206.0,150.3],[206.0,181.3],[146.0,181.3]]]}"
+        "last_occupied": "{\"filename\":\"benchy_4t_TPU_2h49m.gcode\",\"job_id\":\"00008C\",\"object_height\":48.0,\"start_time\":1796192281.7079933}",
+        "outlines": "{\"filename\":\"benchy_4t_TPU_2h49m.gcode\",\"objects\":[[[98.1,108.7],[158.1,108.7],[158.1,139.7],[98.1,139.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -268,20 +268,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 8.88999999999845
+            "used_h": 10.977777777769878
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 8.88999999999845
+            "used_h": 10.977777777769878
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 8.88999999999845
+            "used_h": 10.977777777769878
           }
         },
-        "total_h": 8.88999999999845
+        "total_h": 10.977777777769878
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1796158148,
-        "total": 34,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1796158674,
         "total": 11,
         "window": 1
@@ -141,13 +134,20 @@
         "timestamp": 1796248948,
         "total": 13,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796249330,
+        "total": 12,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"job_id\":\"000090\",\"object_height\":1.8,\"start_time\":1796248934.606738}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_15m45s.gcode\",\"job_id\":\"000091\",\"object_height\":1.8,\"start_time\":1796249317.9622602}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_13m15s.gcode\",\"objects\":[[[43.0,100.0],[81.3,100.0],[81.3,122.1],[43.0,122.1],[43.0,100.0]],[[256.3,106.8],[294.6,106.8],[294.6,128.9],[256.3,128.9],[256.3,106.8]],[[151.1,108.0],[189.4,108.0],[189.4,130.1],[151.1,130.1],[151.1,108.0]]]}"
       },
       "default_macros": {
@@ -217,7 +217,7 @@
             "tmc2240 stepper_z3",
             "tmc2240 extruder"
           ],
-          "timestamp": "2026-12-02T22:01:57Z"
+          "timestamp": "2026-12-02T22:10:14Z"
         },
         "optional": []
       },

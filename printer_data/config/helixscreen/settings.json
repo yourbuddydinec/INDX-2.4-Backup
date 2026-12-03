@@ -150,8 +150,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_16m31s.gcode\",\"job_id\":\"000095\",\"object_height\":1.8,\"start_time\":1796261683.4442353}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_16m31s.gcode\",\"objects\":[[[43.0,100.0],[81.3,100.0],[81.3,122.1],[43.0,122.1],[43.0,100.0]],[[256.3,106.8],[294.6,106.8],[294.6,128.9],[256.3,128.9],[256.3,106.8]],[[151.1,108.0],[189.4,108.0],[189.4,130.1],[151.1,130.1],[151.1,108.0]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_18m27s.gcode\",\"job_id\":\"000096\",\"object_height\":1.8,\"start_time\":1796263970.758197}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_18m27s.gcode\",\"objects\":[[[43.0,100.0],[81.3,100.0],[81.3,122.1],[43.0,122.1],[43.0,100.0]],[[256.3,106.8],[294.6,106.8],[294.6,128.9],[256.3,128.9],[256.3,106.8]],[[151.3,108.3],[189.6,108.3],[189.6,130.5],[151.3,130.5],[151.3,108.3]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -283,20 +283,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 12.791388888875474
+            "used_h": 13.241111111096329
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 12.791388888875474
+            "used_h": 13.241111111096329
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 12.791388888875474
+            "used_h": 13.241111111096329
           }
         },
-        "total_h": 12.791388888875474
+        "total_h": 13.241111111096329
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

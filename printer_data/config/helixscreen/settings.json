@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1796246569,
-        "total": 33,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1796247025,
         "total": 12,
         "window": 1
@@ -143,6 +136,15 @@
         "temp_bucket": 1,
         "timestamp": 1796263996,
         "total": 25,
+        "window": 1
+      },
+      {
+        "phases": {
+          "QGL": 139
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796673123,
+        "total": 233,
         "window": 1
       }
     ]

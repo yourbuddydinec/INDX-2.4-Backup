@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1796248948,
-        "total": 13,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1796249330,
         "total": 12,
         "window": 1
@@ -145,6 +138,13 @@
         "temp_bucket": 1,
         "timestamp": 1796678093,
         "total": 30,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796687984,
+        "total": 31,
         "window": 1
       }
     ]
@@ -412,7 +412,7 @@
         "heat_rate": 0.07084985077381134
       },
       "heater_bed": {
-        "heat_rate": 2.8482534885406494
+        "heat_rate": 2.764655828475952
       }
     }
   },

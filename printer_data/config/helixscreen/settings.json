@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1796765312,
-        "total": 27,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1796773084,
         "total": 32,
         "window": 1
@@ -141,13 +134,20 @@
         "timestamp": 1796844677,
         "total": 28,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797050067,
+        "total": 28,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"retraction_tower_TPU_13m23s.gcode\",\"job_id\":\"0000AD\",\"object_height\":21.4,\"start_time\":1796844648.199655}",
+        "last_occupied": "{\"filename\":\"flowrate_0_TPU_41m3s.gcode\",\"job_id\":\"0000AE\",\"object_height\":2.0,\"start_time\":1797050038.3197093}",
         "outlines": "{\"filename\":\"retraction_tower_TPU_13m23s.gcode\",\"objects\":[[[156.0,161.3],[156.1,160.5],[156.4,159.8],[156.9,159.1],[157.5,158.7],[158.2,158.4],[159.0,158.3],[193.8,158.4],[194.5,158.7],[195.1,159.1],[195.6,159.8],[195.9,160.5],[196.0,161.3],[195.9,171.0],[195.6,171.8],[195.1,172.4],[194.5,172.8],[193.8,173.1],[193.0,173.3],[158.2,173.1],[157.5,172.8],[156.9,172.4],[156.4,171.8],[156.1,171.0],[156.0,161.3]]]}"
       },
       "default_macros": {
@@ -217,7 +217,7 @@
             "tmc2240 stepper_z3",
             "tmc2240 extruder"
           ],
-          "timestamp": "2026-12-11T19:32:21Z"
+          "timestamp": "2026-12-12T04:35:37Z"
         },
         "optional": []
       },

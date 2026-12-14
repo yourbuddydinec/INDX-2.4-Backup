@@ -75,13 +75,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797141976,
-        "total": 16,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797187599,
         "total": 34,
         "window": 1
@@ -140,6 +133,13 @@
         "temp_bucket": 1,
         "timestamp": 1797221666,
         "total": 27,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797225131,
+        "total": 17,
         "window": 1
       }
     ]
@@ -280,20 +280,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 98.62638888900682
+            "used_h": 99.32638888901812
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 98.62638888900682
+            "used_h": 99.32638888901812
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 98.62638888900682
+            "used_h": 99.32638888901812
           }
         },
-        "total_h": 98.62638888900682
+        "total_h": 99.32638888901812
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

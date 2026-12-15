@@ -154,7 +154,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"retraction_tower_TPU_5m41s.gcode\",\"job_id\":\"0000CA\",\"object_height\":8.4,\"start_time\":1797302661.9793894}",
+        "last_occupied": "{\"filename\":\"retraction_tower_TPU_5m41s.gcode\",\"job_id\":\"0000CB\",\"object_height\":8.4,\"start_time\":1797302798.4226763}",
         "outlines": "{\"filename\":\"retraction_tower_TPU_5m41s.gcode\",\"objects\":[[[156.0,161.3],[156.1,160.5],[156.4,159.8],[156.9,159.1],[157.5,158.7],[158.2,158.4],[159.0,158.3],[193.8,158.4],[194.5,158.7],[195.1,159.1],[195.6,159.8],[195.9,160.5],[196.0,161.3],[195.9,171.0],[195.6,171.8],[195.1,172.4],[194.5,172.8],[193.8,173.1],[193.0,173.3],[158.2,173.1],[157.5,172.8],[156.9,172.4],[156.4,171.8],[156.1,171.0],[156.0,161.3]]]}"
       },
       "default_macros": {
@@ -287,20 +287,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 102.55777777794495
+            "used_h": 102.70833333350294
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 102.55777777794495
+            "used_h": 102.70833333350294
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 102.55777777794495
+            "used_h": 102.70833333350294
           }
         },
-        "total_h": 102.55777777794495
+        "total_h": 102.70833333350294
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

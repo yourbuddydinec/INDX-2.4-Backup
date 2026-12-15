@@ -82,13 +82,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797239777,
-        "total": 29,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797242714,
         "total": 26,
         "window": 1
@@ -147,6 +140,13 @@
         "temp_bucket": 1,
         "timestamp": 1797302686,
         "total": 24,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797302815,
+        "total": 17,
         "window": 1
       }
     ]

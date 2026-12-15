@@ -154,7 +154,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 98A_TPU_20m58s.gcode\",\"job_id\":\"0000CD\",\"object_height\":1.8,\"start_time\":1797314398.317835}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 98A_TPU_20m58s.gcode\",\"job_id\":\"0000CE\",\"object_height\":1.8,\"start_time\":1797314777.527579}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 98A_TPU_20m58s.gcode\",\"objects\":[[[146.0,129.1],[184.3,129.1],[184.3,151.3],[146.0,151.3],[146.0,129.1]],[[50.6,129.6],[88.9,129.6],[88.9,151.7],[50.6,151.7],[50.6,129.6]],[[99.2,128.7],[137.5,128.7],[137.5,150.8],[99.2,150.8],[99.2,128.7]],[[242.9,128.6],[281.2,128.6],[281.2,150.7],[242.9,150.7],[242.9,128.6]],[[195.5,130.1],[233.8,130.1],[233.8,152.3],[195.5,152.3],[195.5,130.1]]]}"
       },
       "default_macros": {
@@ -287,20 +287,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 103.50166666684908
+            "used_h": 104.30194444462796
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 103.50166666684908
+            "used_h": 104.30194444462796
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 103.50166666684908
+            "used_h": 104.30194444462796
           }
         },
-        "total_h": 103.50166666684908
+        "total_h": 104.30194444462796
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

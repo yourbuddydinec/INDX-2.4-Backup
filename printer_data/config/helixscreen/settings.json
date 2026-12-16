@@ -19,9 +19,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 5.211709,
+      "frame_ms": 5.101431,
       "passed": true,
-      "version": "1.1.3 (51228a1)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -82,20 +82,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797356895,
-        "total": 63,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
-        "timestamp": 1797360197,
-        "total": 25,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797363473,
         "total": 15,
         "window": 1
@@ -147,6 +133,22 @@
         "temp_bucket": 1,
         "timestamp": 1797390918,
         "total": 24,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797394403,
+        "total": 24,
+        "window": 1
+      },
+      {
+        "phases": {
+          "QGL": 85
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797394527,
+        "total": 86,
         "window": 1
       }
     ]
@@ -224,7 +226,7 @@
             "tmc2240 stepper_z3",
             "tmc2240 extruder"
           ],
-          "timestamp": "2026-12-15T18:32:03Z"
+          "timestamp": "2026-12-16T04:14:00Z"
         },
         "optional": []
       },

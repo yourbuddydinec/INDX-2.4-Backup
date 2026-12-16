@@ -156,7 +156,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_12m43s.gcode\",\"job_id\":\"0000E5\",\"object_height\":1.8,\"start_time\":1797440996.8909922}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_12m43s.gcode\",\"job_id\":\"0000E6\",\"object_height\":1.8,\"start_time\":1797444542.9994934}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_12m43s.gcode\",\"objects\":[[[203.7,74.4],[242.0,74.4],[242.0,96.5],[203.7,96.5],[203.7,74.4]],[[158.8,75.0],[197.1,75.0],[197.1,97.2],[158.8,97.2],[158.8,75.0]],[[115.8,74.6],[154.1,74.6],[154.1,96.8],[115.8,96.8],[115.8,74.6]]]}"
       },
       "default_macros": {

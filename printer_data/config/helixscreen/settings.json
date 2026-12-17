@@ -156,8 +156,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_32m50s.gcode\",\"job_id\":\"0000ED\",\"object_height\":1.8,\"start_time\":1797476417.5378819}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_32m50s.gcode\",\"objects\":[[[17.9,112.4],[56.2,112.4],[56.2,134.6],[17.9,134.6],[17.9,112.4]],[[65.2,112.6],[103.5,112.6],[103.5,134.7],[65.2,134.7],[65.2,112.6]],[[111.0,112.8],[149.3,112.8],[149.3,134.9],[111.0,134.9],[111.0,112.8]],[[158.0,113.3],[196.3,113.3],[196.3,135.4],[158.0,135.4],[158.0,113.3]],[[202.9,144.3],[241.2,144.3],[241.2,166.5],[202.9,166.5],[202.9,144.3]],[[251.0,112.1],[289.3,112.1],[289.3,134.3],[251.0,134.3],[251.0,112.1]],[[297.2,111.8],[335.5,111.8],[335.5,133.9],[297.2,133.9],[297.2,111.8]],[[204.7,112.7],[243.0,112.7],[243.0,134.8],[204.7,134.8],[204.7,112.7]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 92A_TPU_11m6s.gcode\",\"job_id\":\"0000EE\",\"object_height\":1.8,\"start_time\":1797481687.6147904}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 92A_TPU_11m6s.gcode\",\"objects\":[[[92.1,81.1],[130.4,81.1],[130.4,103.3],[92.1,103.3],[92.1,81.1]],[[137.0,82.3],[175.3,82.3],[175.3,104.5],[137.0,104.5],[137.0,82.3]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -289,20 +289,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 153.488888888761
+            "used_h": 154.07749999986873
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 153.488888888761
+            "used_h": 154.07749999986873
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 153.488888888761
+            "used_h": 154.07749999986873
           }
         },
-        "total_h": 153.488888888761
+        "total_h": 154.07749999986873
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

@@ -80,13 +80,6 @@
         "window": 1
       },
       {
-        "phases": {},
-        "temp_bucket": 1,
-        "timestamp": 1797394403,
-        "total": 24,
-        "window": 1
-      },
-      {
         "phases": {
           "QGL": 85
         },
@@ -150,14 +143,21 @@
         "timestamp": 1797475258,
         "total": 89,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797476516,
+        "total": 98,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_32m50s.gcode\",\"job_id\":\"0000EC\",\"object_height\":1.8,\"start_time\":1797475168.7149794}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_12m43s.gcode\",\"objects\":[[[203.7,74.4],[242.0,74.4],[242.0,96.5],[203.7,96.5],[203.7,74.4]],[[158.8,75.0],[197.1,75.0],[197.1,97.2],[158.8,97.2],[158.8,75.0]],[[115.8,74.6],[154.1,74.6],[154.1,96.8],[115.8,96.8],[115.8,74.6]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_32m50s.gcode\",\"job_id\":\"0000ED\",\"object_height\":1.8,\"start_time\":1797476417.5378819}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - TPU 95A_TPU_32m50s.gcode\",\"objects\":[[[17.9,112.4],[56.2,112.4],[56.2,134.6],[17.9,134.6],[17.9,112.4]],[[65.2,112.6],[103.5,112.6],[103.5,134.7],[65.2,134.7],[65.2,112.6]],[[111.0,112.8],[149.3,112.8],[149.3,134.9],[111.0,134.9],[111.0,112.8]],[[158.0,113.3],[196.3,113.3],[196.3,135.4],[158.0,135.4],[158.0,113.3]],[[202.9,144.3],[241.2,144.3],[241.2,166.5],[202.9,166.5],[202.9,144.3]],[[251.0,112.1],[289.3,112.1],[289.3,134.3],[251.0,134.3],[251.0,112.1]],[[297.2,111.8],[335.5,111.8],[335.5,133.9],[297.2,133.9],[297.2,111.8]],[[204.7,112.7],[243.0,112.7],[243.0,134.8],[204.7,134.8],[204.7,112.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -289,20 +289,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 152.61305555545835
+            "used_h": 153.3888888887645
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 152.61305555545835
+            "used_h": 153.3888888887645
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 152.61305555545835
+            "used_h": 153.3888888887645
           }
         },
-        "total_h": 152.61305555545835
+        "total_h": 153.3888888887645
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

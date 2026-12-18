@@ -162,6 +162,13 @@
         "timestamp": 1797566904,
         "total": 152,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797569364,
+        "total": 30,
+        "window": 1
       }
     ]
   },
@@ -428,7 +435,7 @@
         "heat_rate": 0.07084985077381134
       },
       "heater_bed": {
-        "heat_rate": 3.1719892024993896
+        "heat_rate": 3.134615659713745
       }
     }
   },

@@ -1,0 +1,445 @@
+{
+  "active_printer_id": "default",
+  "appearance": {
+    "show_widget_labels": true
+  },
+  "brightness": 82,
+  "config_version": 36,
+  "dark_mode": true,
+  "display": {
+    "bed_mesh_render_mode": 0,
+    "dim_brightness": 30,
+    "dim_sec": 300,
+    "drm_device": "",
+    "gcode_3d_rate": {
+      "board": "unknown/4c/100bm/800x480/32bpp",
+      "rate": 72905.171875,
+      "version": "1.1.4 (fc308b7)"
+    },
+    "gcode_render_mode": 0,
+    "glass_probe": {
+      "board": "egl/4c/100bm/800x480/32bpp",
+      "frame_ms": 5.101431,
+      "passed": true,
+      "version": "1.1.4 (fc308b7)"
+    },
+    "gpu_3d_blocked": false,
+    "gpu_blur_blocked": false,
+    "page_scroll_buttons": false,
+    "screensaver_type": "toasters",
+    "sleep_sec": 3600
+  },
+  "gcode_viewer": {
+    "tube_sides": 4
+  },
+  "input": {
+    "calibration": {
+      "a": 1.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 1.0,
+      "f": 0.0,
+      "valid": false
+    },
+    "long_press_time": 500,
+    "scroll_limit": 10,
+    "scroll_throw": 25,
+    "touch_device": "",
+    "touch_range": {
+      "max_x": 0,
+      "max_y": 0,
+      "min_x": 0,
+      "min_y": 0,
+      "swap_axes": false,
+      "valid": false
+    }
+  },
+  "language": "en",
+  "log_path": "/tmp/helixscreen.log",
+  "motion": {
+    "jog_mode": 0
+  },
+  "print_start_history": {
+    "entries": [
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797488501,
+        "total": 75,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797533801,
+        "total": 235,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797535781,
+        "total": 101,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797554639,
+        "total": 127,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797558096,
+        "total": 48,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797559734,
+        "total": 24,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797566904,
+        "total": 152,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797569364,
+        "total": 30,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797571156,
+        "total": 46,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797573042,
+        "total": 21,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797576552,
+        "total": 1059,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1797580558,
+        "total": 38,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797587721,
+        "total": 328,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797588274,
+        "total": 97,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797589523,
+        "total": 407,
+        "window": 1
+      }
+    ]
+  },
+  "printers": {
+    "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"job_id\":\"000103\",\"object_height\":1.8,\"start_time\":1797589116.2336695}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"objects\":[[[209.3,99.2],[247.5,99.2],[247.5,121.3],[209.3,121.3],[209.3,99.2]],[[107.0,100.8],[145.3,100.8],[145.3,122.9],[107.0,122.9],[107.0,100.8]],[[56.0,102.1],[94.3,102.1],[94.3,124.2],[56.0,124.2],[56.0,102.1]],[[154.9,101.5],[193.2,101.5],[193.2,123.6],[154.9,123.6],[154.9,101.5]]]}"
+      },
+      "default_macros": {
+        "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
+        "load_filament": {
+          "gcode": "LOAD_FILAMENT",
+          "label": "Load"
+        },
+        "macro_1": {
+          "gcode": "HELIX_CLEAN_NOZZLE",
+          "label": "Clean Nozzle"
+        },
+        "macro_2": {
+          "gcode": "HELIX_BED_MESH_IF_NEEDED",
+          "label": "Bed Level"
+        },
+        "unload_filament": {
+          "gcode": "UNLOAD_FILAMENT",
+          "label": "Unload"
+        }
+      },
+      "extra_sensors": {},
+      "fans": {
+        "chamber": "fan_generic bed_fans",
+        "exhaust": "",
+        "hotend": "",
+        "part": "fan"
+      },
+      "filament": {
+        "legacy_tool_import_done": true
+      },
+      "hardware": {
+        "expected": [
+          "heater_bed",
+          "extruder",
+          "fan",
+          "neopixel rainbowstick_top"
+        ],
+        "last_snapshot": {
+          "fans": [
+            "fan_generic ssr_fan",
+            "controller_fan electronics_fans",
+            "fan_generic bed_fans",
+            "fan",
+            "heater_fan indx_heatsink"
+          ],
+          "filament_sensors": [],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "neopixel rainbowstick_top",
+            "neopixel rainbowstick_bottom",
+            "neopixel hotkey_leds",
+            "neopixel indx"
+          ],
+          "sensors": [
+            "temperature_sensor cartographer_coil",
+            "temperature_sensor cartographer",
+            "temperature_sensor chamber",
+            "tmc2240 stepper_x",
+            "tmc2240 stepper_y",
+            "tmc2240 stepper_z",
+            "tmc2240 stepper_z1",
+            "tmc2240 stepper_z2",
+            "tmc2240 stepper_z3",
+            "tmc2240 extruder"
+          ],
+          "timestamp": "2026-12-18T19:32:16Z"
+        },
+        "optional": []
+      },
+      "heaters": {
+        "bed": "heater_bed",
+        "hotend": "extruder"
+      },
+      "leds": {
+        "auto_paired_bases": [
+          "LED_SET_LOGO_LEDS",
+          "LED_SET_NOZZLE_LEDS"
+        ],
+        "auto_state": {
+          "strips": [
+            "neopixel rainbowstick_top"
+          ]
+        },
+        "color_presets": [
+          "#FFFFFF",
+          "#FFD700",
+          "#FF6B35",
+          "#4FC3F7",
+          "#FF4444",
+          "#66BB6A",
+          "#9C27B0",
+          "#00BCD4"
+        ],
+        "last_brightness": 100,
+        "last_color": "#FFFFFF",
+        "last_white": 0.0,
+        "led_on_at_start": false,
+        "light_button_pending": null,
+        "macro_devices": [
+          {
+            "name": "Set Logo Leds",
+            "off_macro": "LED_SET_LOGO_LEDS_OFF",
+            "on_macro": "LED_SET_LOGO_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          },
+          {
+            "name": "Set Nozzle Leds",
+            "off_macro": "LED_SET_NOZZLE_LEDS_OFF",
+            "on_macro": "LED_SET_NOZZLE_LEDS_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
+        "selected": [],
+        "selected_strips": [
+          "neopixel rainbowstick_top"
+        ],
+        "startup_brightness": 80,
+        "strip": "neopixel rainbowstick_top"
+      },
+      "maintenance": {
+        "meters": {
+          "filter": {
+            "interval_h": 200,
+            "notified": false,
+            "used_h": 173.50555555509092
+          },
+          "nozzle": {
+            "interval_h": 500,
+            "notified": false,
+            "used_h": 173.50555555509092
+          },
+          "rails": {
+            "interval_h": 300,
+            "notified": false,
+            "used_h": 173.50555555509092
+          }
+        },
+        "total_h": 173.50555555509092
+      },
+      "moonraker_api_key": false,
+      "moonraker_host": "127.0.0.1",
+      "moonraker_port": 7125,
+      "panel_widgets": {
+        "home": {
+          "grid": "12x8",
+          "main_page_index": 0,
+          "next_page_id": 1,
+          "pages": [
+            {
+              "id": "main",
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "printer_image",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 0,
+                  "colspan": 6,
+                  "enabled": true,
+                  "id": "print_status",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 4,
+                  "colspan": 8,
+                  "enabled": true,
+                  "id": "tips",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "temperature",
+                  "row": 4,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "config": {
+                    "led": "neopixel rainbowstick_top"
+                  },
+                  "enabled": true,
+                  "id": "led",
+                  "row": 4,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 4,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "filament",
+                  "row": 6,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 6,
+                  "rowspan": 2
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "bed_temperature",
+                  "row": 6,
+                  "rowspan": 2
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "printer_name": "V2.4 - Mei",
+      "temp_sensors": {
+        "bed": "heater_bed",
+        "hotend": "extruder"
+      },
+      "type": "Voron 2.4",
+      "wizard_completed": true
+    },
+    "show_printer_switcher": false
+  },
+  "telemetry_enabled": false,
+  "theme": {
+    "preset": 0
+  },
+  "thermal": {
+    "rates": {
+      "extruder": {
+        "heat_rate": 0.07084985077381134
+      },
+      "heater_bed": {
+        "heat_rate": 2.521883726119995
+      }
+    }
+  },
+  "tour": {
+    "completed": true,
+    "last_seen_version": 2
+  },
+  "ui": {},
+  "wizard_completed": true
+}

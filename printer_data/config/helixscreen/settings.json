@@ -161,8 +161,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_9m18s.gcode\",\"job_id\":\"0000F9\",\"object_height\":1.8,\"start_time\":1797559710.1979475}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_9m18s.gcode\",\"objects\":[[[191.5,91.0],[229.8,91.0],[229.8,113.2],[191.5,113.2],[191.5,91.0]],[[146.0,91.2],[184.3,91.2],[184.3,113.3],[146.0,113.3],[146.0,91.2]],[[98.9,91.8],[137.2,91.8],[137.2,113.9],[98.9,113.9],[98.9,91.8]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_6m12s.gcode\",\"job_id\":\"0000FA\",\"object_height\":1.8,\"start_time\":1797566710.441947}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_6m12s.gcode\",\"objects\":[[[95.9,153.1],[134.2,153.1],[134.2,175.2],[95.9,175.2],[95.9,153.1]],[[144.7,154.1],[183.0,154.1],[183.0,176.3],[144.7,176.3],[144.7,154.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",

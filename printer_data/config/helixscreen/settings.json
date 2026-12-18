@@ -63,16 +63,6 @@
   "print_start_history": {
     "entries": [
       {
-        "phases": {
-          "HOMING": 7,
-          "PURGING": 36
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794806498,
-        "total": 196,
-        "window": 1
-      },
-      {
         "phases": {},
         "temp_bucket": 2,
         "timestamp": 1797236418,
@@ -168,6 +158,13 @@
         "temp_bucket": 2,
         "timestamp": 1797569364,
         "total": 30,
+        "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797571156,
+        "total": 46,
         "window": 1
       }
     ]
@@ -435,7 +432,7 @@
         "heat_rate": 0.07084985077381134
       },
       "heater_bed": {
-        "heat_rate": 3.134615659713745
+        "heat_rate": 2.521883726119995
       }
     }
   },

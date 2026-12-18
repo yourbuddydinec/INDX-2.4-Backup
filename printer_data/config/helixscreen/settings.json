@@ -172,7 +172,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"job_id\":\"000103\",\"object_height\":1.8,\"start_time\":1797589116.2336695}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"job_id\":\"000104\",\"object_height\":1.8,\"start_time\":1797622384.2384443}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"objects\":[[[209.3,99.2],[247.5,99.2],[247.5,121.3],[209.3,121.3],[209.3,99.2]],[[107.0,100.8],[145.3,100.8],[145.3,122.9],[107.0,122.9],[107.0,100.8]],[[56.0,102.1],[94.3,102.1],[94.3,124.2],[56.0,124.2],[56.0,102.1]],[[154.9,101.5],[193.2,101.5],[193.2,123.6],[154.9,123.6],[154.9,101.5]]]}"
       },
       "default_macros": {
@@ -305,20 +305,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 173.80555555508042
+            "used_h": 173.91472222174326
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 173.80555555508042
+            "used_h": 173.91472222174326
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 173.80555555508042
+            "used_h": 173.91472222174326
           }
         },
-        "total_h": 173.80555555508042
+        "total_h": 173.91472222174326
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

@@ -65,13 +65,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797476516,
-        "total": 98,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797487790,
         "total": 217,
         "window": 1
@@ -166,13 +159,20 @@
         "timestamp": 1797587721,
         "total": 328,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797588274,
+        "total": 97,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"job_id\":\"000101\",\"object_height\":1.8,\"start_time\":1797587393.4982257}",
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"job_id\":\"000102\",\"object_height\":1.8,\"start_time\":1797588176.9333513}",
         "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_14m10s.gcode\",\"objects\":[[[209.3,99.2],[247.5,99.2],[247.5,121.3],[209.3,121.3],[209.3,99.2]],[[107.0,100.8],[145.3,100.8],[145.3,122.9],[107.0,122.9],[107.0,100.8]],[[56.0,102.1],[94.3,102.1],[94.3,124.2],[56.0,124.2],[56.0,102.1]],[[154.9,101.5],[193.2,101.5],[193.2,123.6],[154.9,123.6],[154.9,101.5]]]}"
       },
       "default_macros": {
@@ -305,20 +305,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 173.40194444398344
+            "used_h": 173.41166666620532
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 173.40194444398344
+            "used_h": 173.41166666620532
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 173.40194444398344
+            "used_h": 173.41166666620532
           }
         },
-        "total_h": 173.40194444398344
+        "total_h": 173.41166666620532
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

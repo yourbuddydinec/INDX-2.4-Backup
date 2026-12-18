@@ -154,8 +154,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_11m39s.gcode\",\"job_id\":\"0000F7\",\"object_height\":1.8,\"start_time\":1797558026.4440923}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_11m39s.gcode\",\"objects\":[[[191.5,91.0],[229.8,91.0],[229.8,113.2],[191.5,113.2],[191.5,91.0]],[[146.0,91.2],[184.3,91.2],[184.3,113.3],[146.0,113.3],[146.0,91.2]],[[98.9,91.8],[137.2,91.8],[137.2,113.9],[98.9,113.9],[98.9,91.8]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_9m18s.gcode\",\"job_id\":\"0000F8\",\"object_height\":1.8,\"start_time\":1797558047.7399645}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG_PETG_9m18s.gcode\",\"objects\":[[[191.5,91.0],[229.8,91.0],[229.8,113.2],[191.5,113.2],[191.5,91.0]],[[146.0,91.2],[184.3,91.2],[184.3,113.3],[146.0,113.3],[146.0,91.2]],[[98.9,91.8],[137.2,91.8],[137.2,113.9],[98.9,113.9],[98.9,91.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -287,20 +287,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 162.4447222217993
+            "used_h": 162.56861111068648
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 162.4447222217993
+            "used_h": 162.56861111068648
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 162.4447222217993
+            "used_h": 162.56861111068648
           }
         },
-        "total_h": 162.4447222217993
+        "total_h": 162.56861111068648
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",

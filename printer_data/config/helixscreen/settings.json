@@ -65,13 +65,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797535781,
-        "total": 101,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797554639,
         "total": 127,
         "window": 1
@@ -166,14 +159,21 @@
         "timestamp": 1797627531,
         "total": 138,
         "window": 1
+      },
+      {
+        "phases": {},
+        "temp_bucket": 2,
+        "timestamp": 1797629532,
+        "total": 40,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_11m3s.gcode\",\"job_id\":\"000105\",\"object_height\":1.8,\"start_time\":1797627393.5018592}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_11m3s.gcode\",\"objects\":[[[96.1,91.5],[134.3,91.5],[134.3,113.7],[96.1,113.7],[96.1,91.5]],[[46.8,92.8],[85.1,92.8],[85.1,114.9],[46.8,114.9],[46.8,92.8]],[[141.1,91.3],[179.4,91.3],[179.4,113.4],[141.1,113.4],[141.1,91.3]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_7m8s.gcode\",\"job_id\":\"000106\",\"object_height\":1.8,\"start_time\":1797629491.7313797}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_7m8s.gcode\",\"objects\":[[[150.6,87.6],[188.9,87.6],[188.9,109.8],[150.6,109.8],[150.6,87.6]],[[197.4,88.5],[235.6,88.5],[235.6,110.7],[197.4,110.7],[197.4,88.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",

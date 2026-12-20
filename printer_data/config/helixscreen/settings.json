@@ -65,13 +65,6 @@
       {
         "phases": {},
         "temp_bucket": 1,
-        "timestamp": 1797554639,
-        "total": 127,
-        "window": 1
-      },
-      {
-        "phases": {},
-        "temp_bucket": 1,
         "timestamp": 1797558096,
         "total": 48,
         "window": 1
@@ -166,14 +159,24 @@
         "timestamp": 1797629532,
         "total": 40,
         "window": 1
+      },
+      {
+        "heating": 13,
+        "phases": {
+          "PURGING": 383
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797752027,
+        "total": 470,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_7m8s.gcode\",\"job_id\":\"000106\",\"object_height\":1.8,\"start_time\":1797629491.7313797}",
-        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_PETG_7m8s.gcode\",\"objects\":[[[150.6,87.6],[188.9,87.6],[188.9,109.8],[150.6,109.8],[150.6,87.6]],[[197.4,88.5],[235.6,88.5],[235.6,110.7],[197.4,110.7],[197.4,88.5]]]}"
+        "last_occupied": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_TPU_13m28s.gcode\",\"job_id\":\"000107\",\"object_height\":1.8,\"start_time\":1797751557.2048833}",
+        "outlines": "{\"filename\":\"Cereal Dry Box - Tag - PETG - Glitter_TPU_13m28s.gcode\",\"objects\":[[[204.2,86.9],[242.5,86.9],[242.5,109.1],[204.2,109.1],[204.2,86.9]],[[159.0,88.8],[197.3,88.8],[197.3,110.9],[159.0,110.9],[159.0,88.8]],[[113.5,88.8],[151.8,88.8],[151.8,110.9],[113.5,110.9],[113.5,88.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -305,20 +308,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 174.30416666617407
+            "used_h": 174.63999999949564
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 174.30416666617407
+            "used_h": 174.63999999949564
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 174.30416666617407
+            "used_h": 174.63999999949564
           }
         },
-        "total_h": 174.30416666617407
+        "total_h": 174.63999999949564
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -429,7 +432,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.07084985077381134
+        "heat_rate": 0.060069259256124496
       },
       "heater_bed": {
         "heat_rate": 2.521883726119995
